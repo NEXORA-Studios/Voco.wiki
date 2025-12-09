@@ -26,7 +26,7 @@ approximation,近似值
 ## Conclusion
 
 After you prepared all the files, directly import the CSV files into the Voco App through the `Add Package` button on the homepage.\
-You are going to see the `Bundle Name` and `Package Name` will be automaticly update after you select the data file.\
+You are going to see the `Bundle Name` and `Package Name` will be automaticly update after you select the data file.
 
 ---
 
